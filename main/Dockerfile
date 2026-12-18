@@ -6,6 +6,7 @@ RUN apt-get update && apt-get install -y \
     default-libmysqlclient-dev \
     build-essential \
     libssl-dev \
+    ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 # The final command is to avoid having multiple package lists (one for each new layer)
 

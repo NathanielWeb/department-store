@@ -93,8 +93,9 @@ DATABASES = {
         'HOST': os.getenv("DB_HOST"),
         'PORT': os.getenv("DB_PORT"),
         'OPTIONS': {
-            'ssl': {'ca': os.getenv("DB_SSL")}
-        }  
+            'ssl_mode': 'VERIFY_IDENTITY',
+            'ssl': {'ca': os.getenv("DB_SSL")},
+        },  
     }
 }
 
